@@ -97,13 +97,13 @@
       "url": "https://github.com/purocean/yank-note-extension/issues"
     },
     "dist": {
-      "shasum": "895af1b6bbb4d00acfd99da526237a22bf9675eb",
-      "tarball": "https://registry.npmjs.org/@yank-note/extension-sidebar-terminal/-/extension-sidebar-terminal-1.2.0.tgz",
+      "shasum": "21ce4644f223c715bcaff7742ec16f95048b06a0",
+      "tarball": "https://registry.npmjs.org/@yank-note/extension-sidebar-terminal/-/extension-sidebar-terminal-1.2.1.tgz",
       "fileCount": 7,
-      "integrity": "sha512-Rgvq2WIWiWbl+n4PEgjeewQV6S4UZDRtHb+57ENw7YHpsXhhNGynJFsLryJO9sfa4DpMgNjy7ySNzBTRANjsaw==",
-      "unpackedSize": 84100
+      "integrity": "sha512-MUMRK6nnfIrsSyJxI+DFmHhYW1C+4qHWYP7Skeym9DcoLM+ycLZZx71J7aPYGnD9rRfrqSXP/rtSQyYvlWZFZA==",
+      "unpackedSize": 84473
     },
-    "icon": "https://registry.yank-note.com/cdn/@yank-note/extension-sidebar-terminal/1.2.0/icon.svg",
+    "icon": "https://registry.yank-note.com/cdn/@yank-note/extension-sidebar-terminal/1.2.1/icon.svg",
     "main": "./dist/index.js",
     "name": "@yank-note/extension-sidebar-terminal",
     "style": "./dist/style.css",
@@ -115,7 +115,7 @@
       "yank-note": "^3.87.0"
     },
     "license": "AGPL-3.0",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "homepage": "https://github.com/purocean/yank-note-extension/tree/main/packages/extension-sidebar-terminal",
     "keywords": [
       "terminal",
@@ -141,8 +141,8 @@
     },
     "description_ZH-CN": "在独立侧栏终端中运行 Shell 命令",
     "displayName_ZH-CN": "侧栏终端",
-    "readmeUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-sidebar-terminal/1.2.0/README.md",
-    "changelogUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-sidebar-terminal/1.2.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-sidebar-terminal/1.2.1/README.md",
+    "changelogUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-sidebar-terminal/1.2.1/CHANGELOG.md",
     "origin": "official"
   },
   {
@@ -339,51 +339,51 @@
     "origin": "official"
   },
   {
-    "name": "@yank-note/extension-graph-view",
-    "version": "1.3.2",
-    "displayName": "Graph View",
-    "description": "Display the repository relationship graph",
-    "displayName_ZH-CN": "Graph View",
-    "description_ZH-CN": "显示仓库关系图谱",
-    "keywords": [],
-    "author": {
-      "name": "Yank Note"
-    },
-    "license": "AGPL-3.0",
-    "homepage": "https://github.com/purocean/yank-note-extension/tree/main/packages/extension-graph-view",
-    "repository": {
-      "type": "git",
-      "url": "git+https://github.com/purocean/yank-note-extension.git"
-    },
-    "main": "./dist/index.js",
-    "style": "./dist/style.css",
-    "icon": "https://registry.yank-note.com/cdn/@yank-note/extension-graph-view/1.3.2/icon.svg",
-    "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.78.0"
-    },
-    "requirements": {
-      "premium": true
-    },
     "bugs": {
       "url": "https://github.com/purocean/yank-note-extension/issues"
     },
     "dist": {
-      "integrity": "sha512-txO7Ls3DG3euM36ksvf75JJlNki9TSRHUVmcSWJ60S4WACHWxxr46jovxfwtwcOHjE8u01GT/1Oem6IaKhNbgw==",
-      "shasum": "bb7d8375d95279303980de6102f399d9f2c61042",
-      "tarball": "https://registry.npmjs.org/@yank-note/extension-graph-view/-/extension-graph-view-1.3.2.tgz",
-      "fileCount": 8,
-      "unpackedSize": 428073
+      "shasum": "0b5959ed4112a19e718d14ca5458295758326a75",
+      "tarball": "https://registry.npmjs.org/@yank-note/extension-graph-view/-/extension-graph-view-1.3.3.tgz",
+      "fileCount": 7,
+      "integrity": "sha512-aEvB0JBpWNsarbAtLiFjOG7y/vIt5V3t4EwYV/iIUYBbZr4q5uHM6/7bKkSdF+5qkBTM1rt6VK/cTlHJWmmGdA==",
+      "unpackedSize": 235362
     },
+    "icon": "https://registry.yank-note.com/cdn/@yank-note/extension-graph-view/1.3.3/icon.svg",
+    "main": "./dist/index.js",
+    "name": "@yank-note/extension-graph-view",
+    "style": "./dist/style.css",
+    "author": {
+      "name": "Yank Note"
+    },
+    "engines": {
+      "node": ">=18.20.2",
+      "yank-note": "^3.78.0"
+    },
+    "license": "AGPL-3.0",
+    "version": "1.3.3",
+    "homepage": "https://github.com/purocean/yank-note-extension/tree/main/packages/extension-graph-view",
+    "keywords": [],
+    "repository": {
+      "url": "git+https://github.com/purocean/yank-note-extension.git",
+      "type": "git"
+    },
+    "description": "Display the repository relationship graph",
     "directories": {},
+    "displayName": "Graph View",
     "maintainers": [
       {
         "name": "purocean",
         "email": "purocean@outlook.com"
       }
     ],
-    "readmeUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-graph-view/1.3.2/README.md",
-    "changelogUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-graph-view/1.3.2/CHANGELOG.md",
+    "requirements": {
+      "premium": true
+    },
+    "description_ZH-CN": "显示仓库关系图谱",
+    "displayName_ZH-CN": "Graph View",
+    "readmeUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-graph-view/1.3.3/README.md",
+    "changelogUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-graph-view/1.3.3/CHANGELOG.md",
     "origin": "official"
   },
   {
@@ -1327,12 +1327,30 @@
     "origin": "official"
   },
   {
+    "bugs": {
+      "url": "https://github.com/purocean/yank-note-extension/issues"
+    },
+    "dist": {
+      "shasum": "3151bf2cc021b99cf7e22e010baf080cef791720",
+      "tarball": "https://registry.npmjs.org/@yank-note/extension-opencode/-/extension-opencode-1.2.5.tgz",
+      "fileCount": 7,
+      "integrity": "sha512-Zs3Pjn1Yr/qZgcpcAzykICa5tFCV36COv62X0RbcL8Tk/M0zRdBtHTQkhOnalUIcOvLEmKRR82LH7t6okDjBRA==",
+      "unpackedSize": 91988
+    },
+    "icon": "https://registry.yank-note.com/cdn/@yank-note/extension-opencode/1.2.5/icon.svg",
+    "main": "./dist/index.js",
     "name": "@yank-note/extension-opencode",
-    "version": "1.2.4",
-    "displayName": "OpenCode",
-    "description": "AI document assistant powered by OpenCode",
-    "displayName_ZH-CN": "OpenCode",
-    "description_ZH-CN": "AI 文档助手，基于 OpenCode 构建",
+    "style": "./dist/style.css",
+    "author": {
+      "name": "Yank Note"
+    },
+    "engines": {
+      "node": ">=18.20.2",
+      "yank-note": "^3.87.0"
+    },
+    "license": "AGPL-3.0",
+    "version": "1.2.5",
+    "homepage": "https://github.com/purocean/yank-note-extension/tree/main/packages/extension-opencode",
     "keywords": [
       "opencode",
       "ai",
@@ -1340,45 +1358,27 @@
       "agent",
       "terminal"
     ],
-    "author": {
-      "name": "Yank Note"
-    },
-    "license": "AGPL-3.0",
-    "homepage": "https://github.com/purocean/yank-note-extension/tree/main/packages/extension-opencode",
     "repository": {
-      "type": "git",
-      "url": "git+https://github.com/purocean/yank-note-extension.git"
+      "url": "git+https://github.com/purocean/yank-note-extension.git",
+      "type": "git"
     },
-    "main": "./dist/index.js",
-    "style": "./dist/style.css",
-    "icon": "https://registry.yank-note.com/cdn/@yank-note/extension-opencode/1.2.4/icon.svg",
-    "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.87.0"
-    },
-    "requirements": {
-      "premium": true,
-      "terminal": true
-    },
-    "bugs": {
-      "url": "https://github.com/purocean/yank-note-extension/issues"
-    },
-    "dist": {
-      "integrity": "sha512-a3Cu/v1iQKQDuH0RKLbL1Kp5IH1rvEYarFbvKsIbWWgGrjuhOoXzbp/lvn0GzcdDNRkryOIspMcdw7CHJe86IA==",
-      "shasum": "15808280bc0fa3f096e8d96e5543357474fed181",
-      "tarball": "https://registry.npmjs.org/@yank-note/extension-opencode/-/extension-opencode-1.2.4.tgz",
-      "fileCount": 7,
-      "unpackedSize": 91617
-    },
+    "description": "AI document assistant powered by OpenCode",
     "directories": {},
+    "displayName": "OpenCode",
     "maintainers": [
       {
         "name": "purocean",
         "email": "purocean@outlook.com"
       }
     ],
-    "readmeUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-opencode/1.2.4/README.md",
-    "changelogUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-opencode/1.2.4/CHANGELOG.md",
+    "requirements": {
+      "premium": true,
+      "terminal": true
+    },
+    "description_ZH-CN": "AI 文档助手，基于 OpenCode 构建",
+    "displayName_ZH-CN": "OpenCode",
+    "readmeUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-opencode/1.2.5/README.md",
+    "changelogUrl": "https://registry.yank-note.com/cdn/@yank-note/extension-opencode/1.2.5/CHANGELOG.md",
     "origin": "official"
   },
   {
